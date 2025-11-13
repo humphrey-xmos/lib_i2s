@@ -54,6 +54,7 @@ static i2s_restart_t i2s_frame_ratio_n(client i2s_frame_callback_if i2s_i,
         clock bclk,
         out buffered port:32 p_lrclk,
         i2s_mode_t mode){
+    UNUSED_RES(p_bclk);
 
     const int offset = (mode == I2S_MODE_I2S) ? 1 : 0;
     int32_t in_samps[16];  // Workaround: should be (num_in << 1) but compiler thinks that isn't const,

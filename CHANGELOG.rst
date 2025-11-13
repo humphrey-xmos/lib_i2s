@@ -1,6 +1,15 @@
 lib_i2s change log
 ==================
 
+UNRELEASED
+----------
+
+  * ADDED: UNUSED() and UNUSED_RES() macros to mark resources as not used
+
+  * Changes to dependencies:
+
+    - lib_xassert: 4.3.0 -> 4.3.3
+
 6.0.1
 -----
 

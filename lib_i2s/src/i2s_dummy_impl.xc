@@ -23,6 +23,16 @@ void i2s_frame_master(
                 in_port_t p_mclk,
                 clock bclk)
 {
+    UNUSED_RES(i2s_i);
+    UNUSED(p_dout);
+    UNUSED(num_out);
+    UNUSED(p_din);
+    UNUSED(num_in);
+    UNUSED(num_data_bits);
+    UNUSED_RES(p_bclk);
+    UNUSED_RES(p_lrclk);
+    UNUSED_RES(p_mclk);
+    UNUSED_RES(bclk);
 }
 
 #undef i2s_frame_slave
@@ -36,6 +46,15 @@ void i2s_frame_slave(CLIENT_INTERFACE(i2s_frame_callback_if, i2s_i),
                 in_buffered_port_32_t p_lrclk,
                 clock bclk)
 {
+    UNUSED_RES(i2s_i);
+    UNUSED(p_dout);
+    UNUSED(num_out);
+    UNUSED(p_din);
+    UNUSED(num_in);
+    UNUSED(num_data_bits);
+    UNUSED_RES(p_bclk);
+    UNUSED_RES(p_lrclk);
+    UNUSED_RES(bclk);
 }
 
 #undef tdm_master
@@ -47,4 +66,11 @@ void tdm_master(CLIENT_INTERFACE(tdm_callback_if, tdm_i),
                 static_const_size_t num_in,
                 clock clk)
 {
+    UNUSED_RES(tdm_i);
+    UNUSED_RES(p_fsync);
+    UNUSED(p_dout);
+    UNUSED(num_out);
+    UNUSED(p_din);
+    UNUSED(num_in);
+    UNUSED_RES(clk);
 }

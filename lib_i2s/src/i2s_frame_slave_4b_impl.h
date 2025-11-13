@@ -41,6 +41,9 @@ static void i2s_frame_slave_init_ports_4b(
         in port p_bclk,
         in buffered port:32 p_lrclk,
         clock bclk){
+    UNUSED(num_out);
+    UNUSED(num_in);
+
     set_clock_on(bclk);
     configure_clock_src(bclk, p_bclk);
     configure_in_port(p_lrclk, bclk);
